@@ -1,0 +1,8 @@
+title: "jump-hero-3d"
+exclude:
+  - ".github"
+  - ".gitignore"
+  - "README.md"
+  - "analysis_options.yaml"
+  - "lib"
+  - "pubspec.yaml"
